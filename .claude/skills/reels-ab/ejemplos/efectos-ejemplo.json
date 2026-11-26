@@ -1,0 +1,17 @@
+[
+ {"_nota": "Rutas relativas a la carpeta de este archivo (o usa --base). Tiempos anclados a palabras. db: −12 se nota mucho · −15 acompaña · −20 sutil. max: segundos que se usan del archivo.", "archivo": "", "t": 0, "db": -99},
+ {"archivo": "Música/whoosh-largo.mp3", "t": 0, "db": -17, "max": 0.95},
+ {"archivo": "Música/interfaz-deslizar.mp3", "t": "@100-0.05", "db": -18, "max": 0.8},
+ {"archivo": "Música/clic.mp3", "t": "@subtítulos-0.02", "db": -18, "max": 0.12},
+ {"archivo": "Música/clic.mp3", "t": "@títulos-0.02", "db": -18, "max": 0.12},
+ {"archivo": "Música/clic.mp3", "t": "@gráficos-0.02", "db": -18, "max": 0.12},
+ {"archivo": "Música/whoosh.mp3", "t": "@in-0.08", "db": -14, "max": 1.2},
+ {"archivo": "Música/whoosh-corto.mp3", "t": "@out-0.08", "db": -14, "max": 1.35},
+ {"archivo": "Música/camara.mp3", "t": "@videos-0.1", "db": -16, "max": 0.3},
+ {"archivo": "Música/pop.mp3", "t": "@videos", "db": -17, "max": 0.9},
+ {"archivo": "Música/interfaz-datos.mp3", "t": "@integrar-0.04", "db": -17, "max": 0.55},
+ {"archivo": "Música/interfaz-popup.mp3", "t": "@claude-0.04", "db": -15, "max": 0.5},
+ {"archivo": "Música/tecleo.mp3", "t": "@prompt", "db": -20, "max": 0.45},
+ {"archivo": "Música/notificacion.mp3", "t": "@mando-0.03", "db": -14},
+ {"archivo": "Música/pluck.mp3", "t": "@todo", "db": -16, "max": 0.9}
+]

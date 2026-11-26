@@ -1,0 +1,24 @@
+{
+ "_nota": "Plan de gráficos de ejemplo. Tiempos: segundos o palabras (@palabra, @palabra#2 = 2.ª vez, @palabra+0.2, @palabra> = final de la palabra). Rutas relativas a «Mi estilo/» (donde está estilo.json) o absolutas.",
+ "zoom_inicial": 1.06,
+ "zooms": [
+  {"t": "@in-0.05", "a": 1.10, "dur": 0.6},
+  {"t": "@out-0.05", "a": 1.0, "dur": 0.6},
+  {"t": "@comenta", "a": 1.05, "dur": 0.9},
+  {"t": "@todo", "a": 1.0, "dur": 1.2}
+ ],
+ "elementos": [
+  {"tipo": "pastilla", "ini": "@100-0.05", "fin": "@video>+0.6", "texto": "100 %", "sub": "hecho con IA"},
+  {"tipo": "lista", "ini": "@todos-0.05", "fin": "@hasta", "mano": "todo", "titulo": "hecho con IA",
+   "items": [{"texto": "Subtítulos", "t": "@subtítulos"}, {"texto": "Títulos", "t": "@títulos"}, {"texto": "Gráficos", "t": "@gráficos"}]},
+  {"tipo": "flotantes", "ini": "@videos-0.1", "fin": "@artificial#3>+0.4",
+   "clips": [{"archivo": "../Videos flotantes/clip1.mp4", "desde": 3}, {"archivo": "../Videos flotantes/clip2.mp4", "desde": 2}]},
+  {"tipo": "logos", "ini": "@claude-0.1", "fin": "@para", "logos": ["logos/claude.png", "logos/higgsfield.png"], "titulo": "Claude × Higgsfield", "sub": "edición con IA"},
+  {"tipo": "prompt", "ini": "@prompts-0.1", "fin": "@integración#1", "t": "@prompts", "etiqueta": "prompt", "texto": "edita mi reel con mi estilo ✦"},
+  {"tipo": "pasos", "ini": "@tutorial-0.05", "fin": "@ediciones", "mano": "tutorial", "titulo": "paso a paso", "tiempos": ["@paso", "@a#3", "@paso#2"]},
+  {"tipo": "estrellas", "ini": "@ediciones", "fin": "@ediciones>+0.4", "imagenes": ["recursos/estrella1.png", "recursos/estrella2.png", "recursos/estrella3.png"]},
+  {"tipo": "comentario", "ini": "@comenta-0.05", "fin": "@y te lo", "t": "@prompt", "texto": "PROMPT"},
+  {"tipo": "mensaje", "ini": "@mando", "fin": "@eso", "usuario": "tuusuario", "texto": "Te envié el tutorial ✓", "icono": "recursos/estrella1.png"},
+  {"tipo": "firma", "ini": "@todo", "imagen": "recursos/estrella3.png", "extras": ["recursos/estrella1.png", "recursos/estrella2.png"]}
+ ]
+}

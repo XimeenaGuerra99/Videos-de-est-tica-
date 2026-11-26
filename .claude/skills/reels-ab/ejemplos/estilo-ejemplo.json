@@ -1,0 +1,25 @@
+{
+ "_nota": "Estilo de ejemplo (AB&Co). Copia este archivo a «Mi estilo/estilo.json» y cambia colores y fuentes por los tuyos. Las rutas son relativas a la carpeta donde guardes este archivo. Medidas en px de 4K (en 1080p se dividen entre 2 solas).",
+ "colores": {
+  "palabra": "#F8EF9A",
+  "clave": "#F2A7F1",
+  "acento": "#6A1538",
+  "tarjeta": "#FAF9F5",
+  "texto": "#252525",
+  "brillo": "#F2A7F1"
+ },
+ "fuentes": {
+  "palabras": "tipografias/TuFuente-Bold.ttf",
+  "titulos": "tipografias/TuFuente-Bold.ttf",
+  "texto": "tipografias/TuFuente-Medium.ttf",
+  "mano": "tipografias/TuFuenteManuscrita.ttf"
+ },
+ "subtitulos": {
+  "tamano": 250,
+  "arriba": 690,
+  "alto": 320
+ },
+ "tarjetas": {
+  "arriba": 2470
+ }
+}

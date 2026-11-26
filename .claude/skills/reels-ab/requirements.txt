@@ -1,0 +1,4 @@
+# Instala primero PyTorch (https://pytorch.org; con tarjeta NVIDIA, la versión con CUDA).
+openai-whisper>=20250625
+numpy>=1.26
+pillow>=10.0
