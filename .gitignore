@@ -1,0 +1,10 @@
+# Videos y audios pesados: no van a git
+*.mp4
+*.mov
+*.m4v
+*.MOV
+*.MP4
+*.wav
+*.mp3
+*.m4a
+**/trabajo/

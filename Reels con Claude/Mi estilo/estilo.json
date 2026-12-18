@@ -1,0 +1,25 @@
+{
+ "_nota": "Estilo de reels de la Dra. Ximena Guerra · Medicina Estética. Basado en su kit de marca (paleta Blush/Rosa tostado/Mocha/Tinta, Playfair Display + Montserrat). Provisional hasta revisar sus referencias. Medidas en px de 4K.",
+ "colores": {
+  "palabra": "#FFFFFF",
+  "clave": "#FFB3B5",
+  "acento": "#8B5E3C",
+  "tarjeta": "#FBEDEA",
+  "texto": "#2A1F1C",
+  "brillo": "#E3A292"
+ },
+ "fuentes": {
+  "palabras": "tipografias/Montserrat-Bold.ttf",
+  "titulos": "tipografias/PlayfairDisplay-SemiBold.ttf",
+  "texto": "tipografias/Montserrat-Medium.ttf",
+  "mano": "tipografias/PlayfairDisplay-MediumItalic.ttf"
+ },
+ "subtitulos": {
+  "tamano": 210,
+  "arriba": 690,
+  "alto": 320
+ },
+ "tarjetas": {
+  "arriba": 2470
+ }
+}
